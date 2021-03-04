@@ -6,7 +6,7 @@ The firmware has to be configured for a particular e-skate. At the very least, t
 1. Open the [Arduino IDE](https://www.arduino.cc/en/Main/Software).
 2. Install the TFT_22_ILI9225 library.
    - Open the Arduino IDE and do `Tools > Manage Libraries... `, in this dialog search for `TFT_22_ILI9225` and install it.
-3. Download Roxie firmware from [releases]() and unzip to your Arduino project directory (typically `$HOME/Documents/Arduino/`).
+3. Download Roxie firmware from [releases](https://github.com/charclo/roxie-firmware/releases) and unzip to your Arduino project directory (typically `$HOME/Documents/Arduino/`).
 3. Open the [roxie.ino](roxie.ino) from Arduino IDE to load the project.
 4. Go to the [roxie_config.h](roxie_config.h) tab and adjust the configuration to your needs.
 5. Connect Roxie to your computer using a micro-usb cable.
